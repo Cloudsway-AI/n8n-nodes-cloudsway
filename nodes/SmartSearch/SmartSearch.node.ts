@@ -38,7 +38,7 @@ export class SmartSearch implements INodeType {
                         name: 'Smart Search',
                         value: 'smartSearch',
                         description: 'Perform a web search using SmartSearch',
-                        action: 'Perform a web search using SmartSearch',
+                        action: 'Perform a web search using smart search',
                         routing: {
                             request: {
                                 method: 'GET',
@@ -145,4 +145,4 @@ export class SmartSearch implements INodeType {
             },
         ],
     };
-}
+} 

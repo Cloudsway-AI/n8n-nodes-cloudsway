@@ -7,7 +7,7 @@ import {
 export class SmartSearchApi implements ICredentialType {
     name = 'smartSearchApi';
     displayName = 'SmartSearch API';
-    documentationUrl = 'www.cloudsway.ai';
+    documentationUrl = 'https://www.cloudsway.ai';
     properties: INodeProperties[] = [
         {
             displayName: 'Endpoint',
