@@ -3,8 +3,8 @@ import { INodeType, INodeTypeDescription, NodeConnectionType } from 'n8n-workflo
 export class SmartSearch implements INodeType {
     description: INodeTypeDescription = {
         displayName: 'SmartSearch',
-        name: 'SmartSearch',
-        icon: 'file:SmartSearch.svg',
+        name: 'smartSearch',
+        icon: 'file:smartSearch.svg',
         group: ['transform'],
         version: 1,
         subtitle: '={{$parameter["operation"]}}',
@@ -16,12 +16,12 @@ export class SmartSearch implements INodeType {
         outputs: [NodeConnectionType.Main],
         credentials: [
             {
-                name: 'SmartSearchApi',
+                name: 'smartSearchApi',
                 required: true,
             },
         ],
         requestDefaults: {
-            baseURL: '={{`https://searchapi.xiaosuai.com/search/${$credentials.serverKey.split("-")[0]}`}}',
+            baseURL: '={{`https://searchapi.xiaosuai.com/search/${$credentials.endpoint}`}}',
             headers: {
                 Accept: 'application/json',
                 'Content-Type': 'application/json',
@@ -36,7 +36,7 @@ export class SmartSearch implements INodeType {
                 options: [
                     {
                         name: 'Smart Search',
-                        value: 'SmartSearch',
+                        value: 'smartSearch',
                         description: 'Perform a web search using SmartSearch',
                         action: 'Perform a web search using SmartSearch',
                         routing: {
@@ -47,7 +47,7 @@ export class SmartSearch implements INodeType {
                         },
                     },
                 ],
-                default: 'SmartSearch',
+                default: 'smartSearch',
             },
             {
                 displayName: 'Query',

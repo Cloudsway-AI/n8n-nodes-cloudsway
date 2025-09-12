@@ -7,15 +7,26 @@ import {
 export class SmartSearchApi implements ICredentialType {
     name = 'smartSearchApi';
     displayName = 'SmartSearch API';
-    documentationUrl = '';
+    documentationUrl = 'www.cloudsway.ai';
     properties: INodeProperties[] = [
         {
-            displayName: 'Server Key',
-            name: 'serverKey',
+            displayName: 'Endpoint',
+            name: 'endpoint',
             type: 'string',
             default: '',
-            placeholder: 'endpoint-apikey',
-            description: 'The API key format is endpoint-apikey',
+            placeholder: 'e.g., your-endpoint-name',
+            description: 'The endpoint name for your SmartSearch API',
+            required: true,
+        },
+        {
+            displayName: 'API Key',
+            name: 'apiKey',
+            type: 'string',
+            default: '',
+            typeOptions: {
+                password: true,
+            },
+            description: 'Your SmartSearch API key',
             required: true,
         },
     ];
@@ -24,8 +35,7 @@ export class SmartSearchApi implements ICredentialType {
         type: 'generic',
         properties: {
             headers: {
-                'Authorization': '=Bearer {{$credentials.serverKey.split("-")[1]}}',
-                'pragma': 'no-cache',
+                'Authorization': '=Bearer {{$credentials.apiKey}}',
             },
         },
     };
