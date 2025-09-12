@@ -1,5 +1,5 @@
 {
-  "name": "n8n-nodes-cloudsway",
+  "name": "@cloudsway-ai/n8n-nodes-cloudsway",
   "version": "0.1.0",
   "description": "n8n node for SmartSearch API",
   "keywords": [
