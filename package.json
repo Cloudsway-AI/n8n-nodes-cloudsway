@@ -1,6 +1,6 @@
 {
   "name": "@cloudsway-ai/n8n-nodes-cloudsway",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "n8n node for SmartSearch API",
   "keywords": [
     "n8n-community-node-package"
@@ -8,7 +8,7 @@
   "license": "MIT",
   "homepage": "https://www.cloudsway.ai/",
   "author": {
-    "name": "Cloudsway AI",
+    "name": "Cloudsway.AI",
     "email": "info@cloudsway.com"
   },
   "repository": {
