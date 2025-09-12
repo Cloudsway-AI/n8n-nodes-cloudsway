@@ -1,0 +1,20 @@
+{
+    "node": "n8n-nodes-cloudsway.SmartSearch",
+    "nodeVersion": "1.0",
+    "codexVersion": "1.0",
+    "categories": [
+        "Miscellaneous"
+    ],
+    "resources": {
+        "credentialDocumentation": [
+            {
+                "url": "https://docs.cloudsway.net/IntelliSearch/api-reference/smartsearch/"
+            }
+        ],
+        "primaryDocumentation": [
+            {
+                "url": "https://www.cloudsway.ai/"
+            }
+        ]
+    }
+}
